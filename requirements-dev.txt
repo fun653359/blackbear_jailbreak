@@ -1,5 +1,0 @@
-# 테스트·그림/소리 생성 도구용 (게임 실행에는 requirements.txt만 필요)
--r requirements.txt
-pytest
-pillow
-numpy
